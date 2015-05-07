@@ -55,8 +55,8 @@ git push origin
 ## RELEASE COMMANDS
 ```
 mvn release:clean
-mvn release:prepare
-mvn release:perform
+mvn release:prepare -Darguments="-DskipTests"
+mvn release:perform -Darguments="-DskipTests"
 ```
 ## OSS SETUP
 1. Login to https://oss.sonatype.org/
