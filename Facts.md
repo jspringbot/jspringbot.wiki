@@ -1,6 +1,6 @@
 # GIT CHECKOUT
-git clone https://github.com/badong2210/jspringbot-mvn-repo.git
-git clone https://github.com/alvinrdeleon/quizler.git
+1. git clone https://github.com/badong2210/jspringbot-mvn-repo.git
+2. git clone https://github.com/jspringbot/jspringbot.git
 
 # GIT MAVEN DEPLOY
 1. Make sure github/jspringbot-libraries and github/jspringbot-mvn-repo are updated and all files are committed
@@ -16,7 +16,7 @@ git clone https://github.com/alvinrdeleon/quizler.git
 	git commit -m "Updated Snapshots"
 	git push origin master
 
-# JSPRINGBOT PAGES BRANCH (How to checkout)
+# PAGES BRANCH (How to checkout)
 
 1. git clone https://github.com/jspringbot/jspringbot.git jspringbot-pages
 2. cd jspringbot-pages/
@@ -27,7 +27,7 @@ git clone https://github.com/alvinrdeleon/quizler.git
 # TO ADD FILES
 git push origin master
 Username for 'https://github.com': badong2210
-Password for 'https://badong2210@github.com': 7y
+Password for 'https://badong2210@github.com': **
 Delta compression using up to 2 threads.
 Compressing objects: 100% (14/14), done.
 Writing objects: 100% (17/17), 3.99 KiB, done.
@@ -40,7 +40,7 @@ git rm -r jspringbot-sample-selenium/
 git commit -m "remove jspringbot-sample-selenium"
 push using github "sync"
 
-# RELEASES START
+# RELEASES
 ## RELEASE COMMANDS
 1. mvn release:clean
 2. mvn release:prepare
