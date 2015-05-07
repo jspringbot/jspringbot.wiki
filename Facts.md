@@ -67,13 +67,7 @@ git push origin --tags
 # TO DELETE WRONG TAGS
 git push --delete origin 1.1
 
-# TO GENERATE LIBRARY DOCUMENTATION FROM JSPRINGBOT LIBRARIES
-1. cd jspringbot-libraries
-2. mvn compile jspringbot:libdoc
-3. copy the generated html file to jspringbot-pages
-4. commit and push
-
-# TO GENERATE LIBRARY DOCUMENTATION FROM JSPRINGBOT
+# TO GENERATE LIBRARY DOCUMENTATION
 1. cd jspringbot-libraries
 2. mvn compile jspringbot:libdoc
 3. copy the generated html file to jspringbot-pages
