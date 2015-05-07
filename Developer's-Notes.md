@@ -1,6 +1,8 @@
 # GIT CHECKOUT
-1. `git clone https://github.com/badong2210/jspringbot-mvn-repo.git`
-2. `git clone https://github.com/jspringbot/jspringbot.git`
+```
+git clone https://github.com/badong2210/jspringbot-mvn-repo.git
+git clone https://github.com/jspringbot/jspringbot.git
+```
 
 # GIT MAVEN DEPLOY
 Make sure github/jspringbot-libraries and github/jspringbot-mvn-repo are updated and all files are committed
@@ -66,8 +68,8 @@ mvn release:perform
 ## RELEASE SEQUENCE
 1. `jspringbot`
 2. `jspringbot-maven-plugin` (update jspringbot to latest release version and commit)
-3. `jspringbot-libraries` (update jspringbot to latest release version and commit)
-4. `jsprintbot-base` (update jspringbot and libraries to latest release version and commit)
+3. `jspringbot-libraries` (update jspringbot and maven plugin to latest release version and commit)
+4. `jsprintbot-base` (update jspringbot, maven plugin and libraries to latest release version and commit)
 
 # TO TAG FILES
 ```
