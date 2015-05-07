@@ -64,10 +64,10 @@ mvn release:perform
 5. Done
 
 ## RELEASE SEQUENCE
-1. (1) `jspringbot`
-2. (2) `jspringbot-maven-plugin` (update jspringbot to latest release version and commit)
-3. (2) `jspringbot-libraries` (update jspringbot to latest release version and commit)
-4. (3) `jsprintbot-base` (update jspringbot and libraries to latest release version and commit)
+1. `jspringbot`
+2. `jspringbot-maven-plugin` (update jspringbot to latest release version and commit)
+3. `jspringbot-libraries` (update jspringbot to latest release version and commit)
+4. `jsprintbot-base` (update jspringbot and libraries to latest release version and commit)
 
 # TO TAG FILES
 ```
